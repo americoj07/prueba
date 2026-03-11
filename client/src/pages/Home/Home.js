@@ -193,7 +193,7 @@ export function Home() {
 
                 <div class="store-card">
                     <div class="icon-circle">
-                        <img src="./src/components/img/dafiti_logo.png" alt="Dafiti">
+                        <img src="./src/components/img/dafiti.png" alt="Dafiti">
                     </div>
                     <h3>Dafiti</h3>
                     <p>De las mejores marcas.</p>
